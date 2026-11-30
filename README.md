@@ -13,6 +13,11 @@ O simulation runs **on the game's own thread** (see below).
 > [cs2-dumper](https://github.com/a2x/cs2-dumper); many thanks to its authors.
 ### Repository layout
 
+> **Disclaimer**
+> This project is published as-is for study and experimentation. Issue reports are not
+> monitored or answered, and there is no commitment to ongoing maintenance or future
+> updates. Use it at your own risk.
+
 | path | what it is |
 | --- | --- |
 | `grenade_helper.cpp` | the whole tool (single source file) |
