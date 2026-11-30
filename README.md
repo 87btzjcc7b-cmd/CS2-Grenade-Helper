@@ -16,7 +16,12 @@ O simulation runs **on the game's own thread** (see below).
 > This project is published as-is for study and experimentation. Issue reports are not
 > monitored or answered, and there is no commitment to ongoing maintenance or future
 > updates. Use it at your own risk.
-> 
+>
+> > **Usage restriction**
+> Do not use this tool on any third-party matchmaking platform in any mode, or in official
+> competitive matchmaking. It is intended only for single-player warmup rooms. Any account
+> ban or other consequence is entirely the user's own responsibility.
+> > 
 ### Repository layout
 
 | path | what it is |
