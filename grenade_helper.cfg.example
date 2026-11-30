@@ -1,0 +1,8 @@
+# Copy to grenade_helper.cfg to start from these measured defaults.
+# J (jump calibration) overwrites jumph / jspeed / jumpvz on a new measurement.
+jumph=25.9375
+jspeed=0.0000
+jumpvz=218.7903
+elast=0.4500
+friction=0.2000
+gravity=0.4000
