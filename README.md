@@ -442,6 +442,13 @@ instead of assuming 750.
 
 ## Notes / caveats
 
+**Edge-of-surface solutions are fragile.** When the solved resting point is a thin edge - for
+example the top lip of a doorway or gate - a sub-degree change in aim, or a tiny mismatch
+between the predicted and the real throw state, can move the landing completely off the
+edge. Applying the printed `setang` from an O/I solve and throwing may therefore still
+miss. In that case either fine-tune the aim manually, or use the solved angle as your view
+direction and run O again: the second solve is anchored on that direction and refines it.
+
 - client.dll RVA table lives in `namespace coff` at the top of grenade_helper.cpp; it is
   pinned to md5 `fe19deefe49e737e24281028a850fce3` and has to be refreshed after a game
   update.
